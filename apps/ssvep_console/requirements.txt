@@ -1,0 +1,35 @@
+# Core dependencies
+PySide6>=6.6
+numpy>=1.24
+
+# Stimulus runner
+psychopy>=2023.1
+
+# Algorithm backend bundled in this workspace
+-e ../../dependencies/metabci
+
+# eego SDK Python binding support
+frozendict
+
+# Signal processing and machine learning
+scipy
+scikit-learn
+mne
+mne_bids
+joblib
+
+# MetaBCI dataset/IO dependencies
+mat73
+py7zr
+
+# Type checking / dev
+mypy>=1.0
+black>=23.0
+isort>=5.12
+pytest
+
+# Web backend (for real Python backend mode)
+fastapi>=0.110
+uvicorn>=0.25
+websockets>=12.0
+httpx>=0.25

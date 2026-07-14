@@ -1,0 +1,23 @@
+# Workspace environment and caches
+.venv/
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+**/.mypy_cache/
+**/.idea/
+**/.vscode/
+
+# Generated packages
+**/build/
+**/dist/
+**/.eggs/
+**/*.egg-info/
+
+# Runtime and research data: keep the directory, ignore its contents.
+data/*
+!data/.gitkeep
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
